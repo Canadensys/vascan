@@ -4,7 +4,7 @@
 
 <head>
 <#if page.search.term?has_content>
-	<title>${rc.getMessage("namesearch_title2",[page.search.term])+ " - " + rc.getMessage("site_title")}</title>
+	<title>${rc.getMessage("namesearch_title2",[page.search.term?html])+ " - " + rc.getMessage("site_title")}</title>
 <#else>
 	<title>${rc.getMessage("namesearch_title1")+ " - " + rc.getMessage("site_title")}</title>
 </#if>
